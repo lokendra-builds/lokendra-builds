@@ -10,8 +10,6 @@ I care more about the problem getting solved than about which language or framew
 - **Durable agent workflows** on Temporal that talk MCP and A2A, so a long-running agent can crash and resume where it stopped
 - **Event-driven traffic and data systems**, including AI traffic management across 580+ km of the Delhi–Mumbai Expressway and 800+ live toll plazas
 
-That code is private. The write-ups are public: [read the case studies →](https://lokendra.dev/#projects)
-
 ## In the open
 
 Six free projects. None needs an account, and four run entirely in your browser with no server behind them.
